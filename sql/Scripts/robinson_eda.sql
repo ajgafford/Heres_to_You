@@ -651,6 +651,7 @@ limit
 -- If wOBA with RISP is volatile, maybe it's
 -- because the percentage of total plate appearances are fairly low,
 -- causing small sample variability?
+
 -- What was the average percentage of PA w/ RISP?
 select
 	round(100.0 * sum("PA") / sum("PAtot"),1) as pct_pa_risp
